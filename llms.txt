@@ -1,0 +1,26 @@
+# IronPeak Fitness Studio
+
+> Strength training gym and fitness studio in Indiranagar, Bengaluru, Karnataka. Free weights, group HIIT and Zumba classes, yoga, and personal training. Memberships from ₹2,500 per month and a free 3-day trial.
+
+IronPeak Fitness Studio is a strength and conditioning gym in Indiranagar, Bengaluru, with group classes, yoga, and certified personal trainers.
+
+- Address: 1st Floor, 612, 12th Main Road, HAL 2nd Stage, Indiranagar, Bengaluru 560038, India
+- Phone: +91 80 4163 7209
+- Hours: Mon–Fri 05:30–22:30, Sat 06:00–21:00, Sun 07:00–13:00
+- Membership: ₹2,500–₹7,500 per month
+- Programs: Strength training, HIIT, Zumba, yoga, personal training
+- Free trial: 3 days
+- Founded: 2019
+
+## Pages
+
+- [Home](https://sunny-kanlas.github.io/test-website-gym-fitness/): Gym overview, hours and member FAQ
+- [About](https://sunny-kanlas.github.io/test-website-gym-fitness/about.html): Founder and coaching team
+- [Strength](https://sunny-kanlas.github.io/test-website-gym-fitness/programs/strength-training.html): Strength floor and lifting programs
+- [Classes](https://sunny-kanlas.github.io/test-website-gym-fitness/programs/group-classes.html): Class types and timetable
+- [Yoga](https://sunny-kanlas.github.io/test-website-gym-fitness/yoga-wellness.html): Yoga and mobility classes
+- [Personal training](https://sunny-kanlas.github.io/test-website-gym-fitness/personal-training.html): Personal training packages
+- [Pricing](https://sunny-kanlas.github.io/test-website-gym-fitness/membership-pricing.html): Membership plans and prices
+- [Free trial](https://sunny-kanlas.github.io/test-website-gym-fitness/free-trial.html): Free trial booking form
+- [Contact](https://sunny-kanlas.github.io/test-website-gym-fitness/contact.html): Address, phone and directions
+- [Blog](https://sunny-kanlas.github.io/test-website-gym-fitness/blog.html): Training articles

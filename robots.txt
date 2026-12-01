@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /test-website-gym-fitness/personal-training.html
+
+Sitemap: https://sunny-kanlas.github.io/test-website-gym-fitness/sitemap.xml
